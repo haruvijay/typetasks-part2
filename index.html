@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Daymark is a calm, focused place to move your tasks forward."
+    />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>Daymark — Make room for what's next</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="masthead">
+        <a class="wordmark" href="./" aria-label="Daymark home">
+          <span class="wordmark-mark" aria-hidden="true">d</span>
+          <span>daymark</span>
+        </a>
+        <span class="masthead-note">A little clarity, every day</span>
+      </header>
+
+      <section class="workspace" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow">YOUR SPACE TO FOCUS</p>
+          <h1 id="page-title">Make room for<br /><span>what’s next.</span></h1>
+          <p class="intro-copy">
+            Capture a thought. Take one small step. Keep your day moving.
+          </p>
+        </div>
+
+        <form class="composer" id="task-form">
+          <label class="sr-only" for="title">Task title</label>
+          <input
+            id="title"
+            name="title"
+            type="text"
+            placeholder="What would you like to move forward?"
+            autocomplete="off"
+            maxlength="160"
+            required
+          />
+          <div class="composer-actions">
+            <label class="sr-only" for="status">Starting status</label>
+            <select id="status" name="status">
+              <option value="todo">To do</option>
+              <option value="in-progress">In progress</option>
+              <option value="done">Done</option>
+            </select>
+            <button class="add-button" id="add" type="submit">
+              <span aria-hidden="true">+</span> Add task
+            </button>
+          </div>
+        </form>
+
+        <section class="task-panel" aria-label="Your tasks">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">YOUR DAY, IN VIEW</p>
+              <h2>Task board</h2>
+            </div>
+            <p class="summary" id="summary" aria-live="polite"></p>
+          </div>
+          <nav class="chips" id="chips" aria-label="Filter tasks"></nav>
+          <ul class="task-list" id="list" aria-live="polite"></ul>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>One thing at a time.</span>
+        <span>Built for your next small win <span aria-hidden="true">✳</span></span>
+      </footer>
+    </main>
+  </body>
+</html>
